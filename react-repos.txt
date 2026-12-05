@@ -44,6 +44,7 @@ bcgov/cas-ggircs
 bcgov/cas-registration
 bcgov/cas-template-app
 bcgov/cheque-verification
+bcgov/chosen
 bcgov/cisb-referral
 bcgov/citz-dss-dbumt
 bcgov/citz-grs-dats
@@ -104,7 +105,6 @@ bcgov/elmsd-nextjs-headless
 bcgov/elmsd-nodejs
 bcgov/epic-public
 bcgov/EPIC.analytics
-bcgov/EPIC.auth
 bcgov/EPIC.centre
 bcgov/EPIC.common
 bcgov/EPIC.compliance
@@ -120,6 +120,7 @@ bcgov/error-lookup-tool
 bcgov/ets-cpf-ea-onboarding
 bcgov/falcon-startup-sample-project
 bcgov/fds-design
+bcgov/fin-pay-transparency
 bcgov/foi-docreviewer
 bcgov/foi-flow
 bcgov/foi-help
@@ -184,8 +185,6 @@ bcgov/nr-epd-digital-services
 bcgov/nr-epd-organics-info
 bcgov/nr-fam
 bcgov/nr-fam-isss
-bcgov/nr-fom
-bcgov/nr-fop
 bcgov/nr-frep
 bcgov/nr-fspts
 bcgov/nr-fta
@@ -204,7 +203,7 @@ bcgov/nr-pies
 bcgov/nr-rec-resources
 bcgov/nr-rec-signage
 bcgov/nr-rept
-bcgov/nr-results-exam
+bcgov/nr-results
 bcgov/nr-scs
 bcgov/nr-silva
 bcgov/nr-site-registry
@@ -231,7 +230,6 @@ bcgov/psa-job-store
 bcgov/psfs-sis
 bcgov/PSP
 bcgov/pubcode
-bcgov/qdemo
 bcgov/qs1
 bcgov/queue-management
 bcgov/quickstart-natual-resource-app
@@ -265,6 +263,7 @@ bcgov/standard-graphemes
 bcgov/startup-sample-project-aws-containers
 bcgov/startup-sample-project-aws-serverless-TFC
 bcgov/startup-sample-project-aws-virtual-machines
+bcgov/sysdig-ai-remediation-testing
 bcgov/template-repository
 bcgov/tenant-management-system
 bcgov/test22
@@ -287,6 +286,7 @@ bcgov/workbc-ches-email-blast
 bcgov/workbc-ctt
 bcgov/workbc-email-preview
 bcgov/workbc-forms
+bcgov/workbc-jb
 bcgov/workbc-mobile-app-website
 bcgov/workbc-mobile-notifications-api
 bcgov/workbc-small-grants

@@ -2,62 +2,70 @@
 
 | Component | Total Instances | Repos Using It |
 | --- | --- | --- |
-| Button | 1408 | 26 |
-| Link | 424 | 11 |
-| TextField | 295 | 23 |
-| InlineAlert | 228 | 14 |
-| Checkbox | 151 | 15 |
-| Text | 149 | 6 |
-| TextArea | 123 | 10 |
-| Select | 122 | 16 |
-| Modal | 122 | 12 |
-| NumberField | 101 | 2 |
-| ButtonGroup | 98 | 8 |
-| Radio | 91 | 13 |
-| Heading | 89 | 9 |
-| AlertDialog | 85 | 8 |
-| Form | 84 | 9 |
-| Header | 64 | 49 |
-| DatePicker | 60 | 6 |
-| RadioGroup | 50 | 13 |
-| Footer | 49 | 42 |
-| Dialog | 37 | 11 |
-| Callout | 32 | 6 |
-| CheckboxGroup | 26 | 9 |
-| Accordion | 25 | 7 |
-| ProgressCircle | 21 | 5 |
-| Tooltip | 18 | 5 |
-| MenuItem | 17 | 2 |
-| Switch | 15 | 7 |
-| SvgInfoIcon | 15 | 2 |
-| AccordionGroup | 14 | 5 |
-| ToggleButton | 12 | 3 |
-| Separator | 12 | 4 |
-| TagList | 9 | 6 |
-| TagGroup | 9 | 6 |
-| ProgressBar | 9 | 4 |
-| MenuTrigger | 9 | 3 |
-| Menu | 9 | 3 |
-| SvgChevronDownIcon | 8 | 4 |
-| AlertBanner | 8 | 4 |
-| TooltipTrigger | 6 | 5 |
-| ToggleButtonGroup | 6 | 3 |
-| SvgExclamationIcon | 6 | 4 |
-| SvgCloseIcon | 4 | 3 |
-| SvgUpRightFromSquareIcon | 3 | 1 |
-| SvgExclamationCircleIcon | 3 | 1 |
-| SvgChevronUpIcon | 3 | 2 |
-| SvgChevronRightIcon | 3 | 2 |
-| SvgChevronLeftIcon | 3 | 2 |
-| SvgCheckCircleIcon | 3 | 2 |
-| Subheader | 3 | 2 |
+| Button | 1502 | 30 |
+| Link | 434 | 12 |
+| TextField | 313 | 24 |
+| InlineAlert | 261 | 16 |
+| Checkbox | 165 | 16 |
+| Text | 157 | 7 |
+| Select | 138 | 17 |
+| TextArea | 129 | 11 |
+| Modal | 127 | 14 |
+| ButtonGroup | 114 | 10 |
+| Radio | 110 | 15 |
+| NumberField | 102 | 3 |
+| Heading | 98 | 11 |
+| AlertDialog | 89 | 10 |
+| Form | 88 | 10 |
+| Header | 64 | 47 |
+| DatePicker | 61 | 7 |
+| RadioGroup | 60 | 15 |
+| Footer | 50 | 41 |
+| Dialog | 38 | 12 |
+| Callout | 33 | 7 |
+| CheckboxGroup | 32 | 11 |
+| Accordion | 32 | 8 |
+| ProgressCircle | 25 | 6 |
+| MenuItem | 22 | 2 |
+| AccordionGroup | 21 | 6 |
+| Tooltip | 19 | 6 |
+| Switch | 17 | 8 |
+| ToggleButton | 16 | 4 |
+| SvgInfoIcon | 16 | 3 |
+| Separator | 15 | 5 |
+| AlertBanner | 15 | 5 |
+| TagList | 12 | 7 |
+| TagGroup | 12 | 7 |
+| MenuTrigger | 12 | 4 |
+| Menu | 12 | 4 |
+| ProgressBar | 11 | 6 |
+| SvgChevronDownIcon | 9 | 5 |
+| TooltipTrigger | 7 | 6 |
+| ToggleButtonGroup | 7 | 4 |
+| SvgExclamationIcon | 7 | 5 |
+| SvgCloseIcon | 5 | 4 |
+| SvgUpRightFromSquareIcon | 4 | 2 |
+| SvgExclamationCircleIcon | 4 | 2 |
+| SvgChevronUpIcon | 4 | 3 |
+| SvgChevronRightIcon | 4 | 3 |
+| SvgChevronLeftIcon | 4 | 3 |
+| SvgCheckCircleIcon | 4 | 3 |
+| Subheader | 4 | 3 |
+| DialogTrigger | 4 | 2 |
 | FooterLinks | 3 | 2 |
-| DialogTrigger | 2 | 1 |
-| SvgCheckIcon | 1 | 1 |
-| SvgBcOutlineIcon | 1 | 1 |
-| SvgBcLogo | 1 | 1 |
-| MenuSectionHeader | 1 | 1 |
-| MenuSection | 1 | 1 |
+| SvgCheckIcon | 2 | 2 |
+| SvgBcOutlineIcon | 2 | 2 |
+| SvgBcLogo | 2 | 2 |
+| MenuSectionHeader | 2 | 1 |
+| MenuSection | 2 | 1 |
+| TimeField | 1 | 1 |
+| SvgReactAriaIcon | 1 | 1 |
+| SvgPlusIcon | 1 | 1 |
+| SvgPlaceholderIcon | 1 | 1 |
+| SvgMinusIcon | 1 | 1 |
+| SvgCalendarIcon | 1 | 1 |
+| SvgBetaIcon | 1 | 1 |
+| Calendar | 1 | 1 |
 
 ## React versions for repos using the component library
 
@@ -81,8 +89,10 @@
 | sdg | apps/portal-web/package.json | dependencies | catalog: |
 | sdg | packages/design-system/package.json | devDependencies | catalog: |
 | sdg | packages/design-system/package.json | peerDependencies | catalog: |
-| sdg | packages/sdg-header/package.json | devDependencies | catalog: |
-| sdg | packages/sdg-header/package.json | peerDependencies | catalog: |
+| sdg | packages/feature-flags/package.json | devDependencies | catalog: |
+| sdg | packages/feature-flags/package.json | peerDependencies | catalog: |
+| sdg | packages/shared-ui/package.json | devDependencies | catalog: |
+| sdg | packages/shared-ui/package.json | peerDependencies | catalog: |
 | sdg | tooling/typescript-config/package.json | devDependencies | catalog: |
 | myss | Apps/MyssContent/package.json | dependencies | ^18.0.0 |
 | cst-feedback-pkg | package.json | peerDependencies | ^18.0.0 |
@@ -94,29 +104,27 @@
 | coast-cbb-ledger | package.json | dependencies | ^18.3.1 |
 | iis-portal-prototype-v1 | package.json | dependencies | ^18.3.1 |
 | nr-ems-wr | frontend/package.json | dependencies | ^18.3.1 |
-| nr-epd-organics-info | frontend/package.json | dependencies | ^18.3.1 |
 | qs1 | frontend/package.json | dependencies | ^18.3.1 |
 | quickstart-openshift-demo | frontend/package.json | dependencies | ^18.3.1 |
 | small-claims-assistant-prototype | web/package.json | dependencies | ^18.3.1 |
 | template-repository | app/client/package.json | dependencies | ^18.3.1 |
 | address-change | frontend/package.json | dependencies | ^19.0.0 |
+| chosen | frontend/package.json | dependencies | ^19.0.0 |
 | common-notify | frontend/package.json | dependencies | ^19.0.0 |
 | CONN-TAP | app/frontend/package.json | dependencies | ^19.0.0 |
 | educ-azure-app | frontend/package.json | dependencies | ^19.0.0 |
 | error-lookup-tool | package.json | dependencies | ^19.0.0 |
+| fin-pay-transparency | packages/@bcgov_vuetify-theme/demos/bcgov-react-components-demo/package.json | dependencies | ^19.0.0 |
 | gis-pantry | scripts/stac-react-demo/package.json | dependencies | ^19.0.0 |
 | nr-acrfd-comments | .backup/frontend/package.json | dependencies | ^19.0.0 |
-| nr-fop | frontend/package.json | dependencies | ^19.0.0 |
 | nr-gbms | frontend/package.json | dependencies | ^19.0.0 |
 | nr-hbs-client-api | frontend/package.json | dependencies | ^19.0.0 |
 | nr-ipm-platform | frontend/package.json | dependencies | ^19.0.0 |
 | nr-nodejs-sample-openshift | frontend/package.json | dependencies | ^19.0.0 |
 | nr-rec-signage | frontend/package.json | dependencies | ^19.0.0 |
-| nr-scs | frontend/package.json | dependencies | ^19.0.0 |
 | nr-tenures-api | frontend/package.json | dependencies | ^19.0.0 |
 | nr-timber-mark-api | frontend/package.json | dependencies | ^19.0.0 |
 | pubcode | frontend/package.json | dependencies | ^19.0.0 |
-| qdemo | frontend/package.json | dependencies | ^19.0.0 |
 | quickstart-openshift | frontend/package.json | dependencies | ^19.0.0 |
 | sdx-reference-impl | frontend/package.json | dependencies | ^19.0.0 |
 | abi-landing-page | package.json | dependencies | ^19.1.0 |
@@ -135,7 +143,9 @@
 | Capstone-2026 | package.json | devDependencies | ^19.2.7 |
 | automated-statusing-tool | frontend/package.json | dependencies | ^19.2.8 |
 | bcgw-replication-monitor | apps/web/package.json | dependencies | ^19.3.1 |
+| bcparks-staff-portal | frontend/package.json | dependencies | ^19.3.1 |
 | digital-trust-common-service | apps/ui/package.json | dependencies | ^19.3.1 |
+| nr-epd-organics-info | frontend/package.json | dependencies | ^19.3.1 |
 | nr-nmp | frontend/package.json | dependencies | ^19.3.1 |
 
 ## React versions for all `bcgov` repos
@@ -144,6 +154,7 @@
 | --- | --- | --- | --- | --- |
 | biohubbc-taxonomy | app/package.json | dependencies | ~16.14.0 | ❌ |
 | restoration-tracker | app/package.json | dependencies | ~16.14.0 | ❌ |
+| sysdig-ai-remediation-testing | frontend/package.json | dependencies | ~16.14.0 | ❌ |
 | tfrs | frontend/package.json | dependencies | ~16.14.0 | ❌ |
 | nert-restoration-tracker | app/package.json | dependencies | ~18.3.1 | ❌ |
 | bc-wallet-mobile | packages/bcsc-core/package.json | devDependencies | ~19.1.4 | ❌ |
@@ -232,7 +243,6 @@
 | developer-experience-team | DevExMobileTestApp/package.json | dependencies | 19.3.0 | ❌ |
 | healthgateway | Apps/WebClient/src/ClientApp/package.json | dependencies | 19.3.0 | ❌ |
 | nr-compliance-enforcement | backend/package.json | dependencies | 19.3.0 | ❌ |
-| zeva2 | next/package.json | dependencies | 19.3.0 | ❌ |
 | myss | Apps/MyssAdminWebclient/package.json | dependencies | 19.3.1 | ✅ |
 | myss | Apps/MyssFormio/package.json | peerDependencies | 19.3.1 | ✅ |
 | myss | Apps/MyssWebclient/package.json | dependencies | 19.3.1 | ✅ |
@@ -240,13 +250,16 @@
 | standard-graphemes | validator/frontend/package.json | dependencies | 19.3.1 | ✅ |
 | CONN-CCBC-portal | app/package.json | dependencies | 19.3.1 | ❌ |
 | nr-pies | package.json | dependencies | 19.3.1 | ❌ |
-| tno | app/package.json | dependencies | 19.3.1 | ❌ |
+| tno | src/app/package.json | dependencies | 19.3.1 | ❌ |
+| zeva2 | next/package.json | dependencies | 19.3.1 | ❌ |
 | sdg | apps/console-web/package.json | dependencies | catalog: | ✅ |
 | sdg | apps/portal-web/package.json | dependencies | catalog: | ✅ |
 | sdg | packages/design-system/package.json | devDependencies | catalog: | ✅ |
 | sdg | packages/design-system/package.json | peerDependencies | catalog: | ✅ |
-| sdg | packages/sdg-header/package.json | devDependencies | catalog: | ✅ |
-| sdg | packages/sdg-header/package.json | peerDependencies | catalog: | ✅ |
+| sdg | packages/feature-flags/package.json | devDependencies | catalog: | ✅ |
+| sdg | packages/feature-flags/package.json | peerDependencies | catalog: | ✅ |
+| sdg | packages/shared-ui/package.json | devDependencies | catalog: | ✅ |
+| sdg | packages/shared-ui/package.json | peerDependencies | catalog: | ✅ |
 | sdg | tooling/typescript-config/package.json | devDependencies | catalog: | ✅ |
 | bcew-monorepo | package.json | peerDependencies | catalog: | ❌ |
 | moh-am-themes | account-theme/extension/moh-keycloak-theme/src/main/resources/theme/moh-app-realm-account/account/src/package.json | dependencies | npm:@pika/react@^16.13.1 | ❌ |
@@ -268,7 +281,6 @@
 | zeva | frontend/package.json | dependencies | ^16.12.0 | ❌ |
 | access-to-technology | client/package.json | dependencies | ^16.13.1 | ❌ |
 | EDUC-CCOF-D365 | PcfControls/CCOFCustomBanners/package.json | dependencies | ^16.13.1 | ❌ |
-| jag-file-submission | src/frontend/efiling-frontend/package.json | dependencies | ^16.13.1 | ❌ |
 | TransAction | client/package.json | dependencies | ^16.13.1 | ❌ |
 | workbc-small-grants | client/package.json | dependencies | ^16.13.1 | ❌ |
 | csit-backstage-poc | plugins/catalog-dataset/package.json | devDependencies | ^16.13.1 || ^17.0.0 || ^18.0.0 | ❌ |
@@ -295,10 +307,7 @@
 | foi-flow | forms-flow-web/package.json | dependencies | ^17.0.2 | ❌ |
 | itvr | frontend/package.json | dependencies | ^17.0.2 | ❌ |
 | jag-ai-reviewer | src/frontend/ai-reviewer-admin/package.json | dependencies | ^17.0.2 | ❌ |
-| jag-file-submission | src/frontend/efiling-demo/package.json | dependencies | ^17.0.2 | ❌ |
 | jag-servebc | forms-flow-ai/forms-flow-web/package.json | dependencies | ^17.0.2 | ❌ |
-| nr-epd-digital-services | forms-flow-ai/forms-flow-ai-ee/forms-flow-web/package.json | dependencies | ^17.0.2 | ❌ |
-| nr-epd-digital-services | forms-flow-ai/forms-flow-ai-micro-front-ends/forms-flow-nav/package.json | dependencies | ^17.0.2 | ❌ |
 | workbc-mobile-notifications-api | package.json | dependencies | ^17.0.2 | ❌ |
 | aries-oca-explorer | package.json | dependencies | ^18 | ❌ |
 | brm-app | package.json | dependencies | ^18 | ❌ |
@@ -310,6 +319,8 @@
 | developer-portal | plugins/techdoc-expandable-toc/package.json | peerDependencies | ^18.0.0 | ❌ |
 | developer-portal | plugins/toc-fix2/package.json | peerDependencies | ^18.0.0 | ❌ |
 | digital-trust-toolkit | package.json | dependencies | ^18.0.0 | ❌ |
+| jag-file-submission | src/frontend/efiling-demo/package.json | dependencies | ^18.0.0 | ❌ |
+| jag-file-submission | src/frontend/efiling-frontend/package.json | dependencies | ^18.0.0 | ❌ |
 | whis-ui | package.json | dependencies | ^18.0.0 | ❌ |
 | cst-feedback-pkg | package.json | peerDependencies | ^18.0.0 || ^19.0.0 | ✅ |
 | csit-backstage-microcks-plugin | packages/app/package.json | dependencies | ^18.0.2 | ❌ |
@@ -335,7 +346,6 @@
 | epic-public | package.json | dependencies | ^18.2.0 | ❌ |
 | EPIC.analytics | package.json | devDependencies | ^18.2.0 | ❌ |
 | EPIC.analytics | package.json | peerDependencies | ^18.2.0 | ❌ |
-| EPIC.auth | auth-web/package.json | dependencies | ^18.2.0 | ❌ |
 | EPIC.centre | centre-web/package.json | dependencies | ^18.2.0 | ❌ |
 | EPIC.compliance | compliance-web/package.json | dependencies | ^18.2.0 | ❌ |
 | EPIC.conditions | condition-web/package.json | dependencies | ^18.2.0 | ❌ |
@@ -358,8 +368,6 @@
 | nr-af-pods | testing/test-automation-tools/pods-chrome-extension/package.json | dependencies | ^18.2.0 | ❌ |
 | nr-enmods-dar | frontend/package.json | dependencies | ^18.2.0 | ❌ |
 | nr-epd-digital-services | cats-frontend/package.json | dependencies | ^18.2.0 | ❌ |
-| nr-epd-digital-services | frontend/package.json | dependencies | ^18.2.0 | ❌ |
-| nr-epd-digital-services | map-package/package.json | dependencies | ^18.2.0 | ❌ |
 | nr-mals | frontend/package.json | dependencies | ^18.2.0 | ❌ |
 | nr-site-registry | frontend/package.json | dependencies | ^18.2.0 | ❌ |
 | onroutebc-policy-engine | src/_examples/usage/react-frontend-example/package.json | dependencies | ^18.2.0 | ❌ |
@@ -381,7 +389,6 @@
 | coast-cbb-ledger | package.json | dependencies | ^18.3.1 | ✅ |
 | iis-portal-prototype-v1 | package.json | dependencies | ^18.3.1 | ✅ |
 | nr-ems-wr | frontend/package.json | dependencies | ^18.3.1 | ✅ |
-| nr-epd-organics-info | frontend/package.json | dependencies | ^18.3.1 | ✅ |
 | qs1 | frontend/package.json | dependencies | ^18.3.1 | ✅ |
 | quickstart-openshift-demo | frontend/package.json | dependencies | ^18.3.1 | ✅ |
 | small-claims-assistant-prototype | web/package.json | dependencies | ^18.3.1 | ✅ |
@@ -417,33 +424,31 @@
 | workbc-chefs-cfms | packages/admin-client/package.json | dependencies | ^18.3.1 | ❌ |
 | workbc-chefs-cfms | packages/external-client/package.json | dependencies | ^18.3.1 | ❌ |
 | workbc-chefs-cfms | packages/static/package.json | dependencies | ^18.3.1 | ❌ |
-| bcparks-staff-portal | frontend/package.json | dependencies | ^19 | ❌ |
+| workbc-jb | src/WorkBC.Admin.V2/frontend/package.json | dependencies | ^18.3.1 | ❌ |
 | csbc-single-digital-gateway | packages/documents/package.json | peerDependencies | ^19 | ❌ |
 | csbc-single-digital-gateway | packages/emails/package.json | peerDependencies | ^19 | ❌ |
 | csbc-single-digital-gateway | packages/forms/package.json | peerDependencies | ^19 | ❌ |
 | csbc-single-digital-gateway | packages/react/package.json | peerDependencies | ^19 | ❌ |
 | csbc-single-digital-gateway | packages/ui/package.json | peerDependencies | ^19 | ❌ |
 | address-change | frontend/package.json | dependencies | ^19.0.0 | ✅ |
+| chosen | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | common-notify | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | CONN-TAP | app/frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | educ-azure-app | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | error-lookup-tool | package.json | dependencies | ^19.0.0 | ✅ |
+| fin-pay-transparency | packages/@bcgov_vuetify-theme/demos/bcgov-react-components-demo/package.json | dependencies | ^19.0.0 | ✅ |
 | gis-pantry | scripts/stac-react-demo/package.json | dependencies | ^19.0.0 | ✅ |
 | nr-acrfd-comments | .backup/frontend/package.json | dependencies | ^19.0.0 | ✅ |
-| nr-fop | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | nr-gbms | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | nr-hbs-client-api | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | nr-ipm-platform | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | nr-nodejs-sample-openshift | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | nr-rec-signage | frontend/package.json | dependencies | ^19.0.0 | ✅ |
-| nr-scs | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | nr-tenures-api | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | nr-timber-mark-api | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | pubcode | frontend/package.json | dependencies | ^19.0.0 | ✅ |
-| qdemo | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | quickstart-openshift | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | sdx-reference-impl | frontend/package.json | dependencies | ^19.0.0 | ✅ |
-| common-hosted-workflow | doc-site/package.json | dependencies | ^19.0.0 | ❌ |
 | cthub | frontend/package.json | dependencies | ^19.0.0 | ❌ |
 | ditp-showcase-creator-ui | package.json | dependencies | ^19.0.0 | ❌ |
 | fds-design | package.json | dependencies | ^19.0.0 | ❌ |
@@ -463,6 +468,7 @@
 | caregiver-portal | caregiver-portal/package.json | dependencies | ^19.1.0 | ❌ |
 | conservation-prioritization | frontend/package.json | dependencies | ^19.1.0 | ❌ |
 | nr-csp | frontend/package.json | dependencies | ^19.1.0 | ❌ |
+| nr-scs | frontend/package.json | dependencies | ^19.1.0 | ❌ |
 | prp-map | package.json | peerDependencies | ^19.1.0 | ❌ |
 | quickstart-natual-resource-app | frontend/package.json | dependencies | ^19.1.0 | ❌ |
 | RIDE | src/frontend/package.json | dependencies | ^19.1.0 | ❌ |
@@ -479,7 +485,6 @@
 | csbc-nodejs-starter | packages/ui/package.json | devDependencies | ^19.2.0 | ❌ |
 | csbc-nodejs-starter | packages/ui/package.json | peerDependencies | ^19.2.0 | ❌ |
 | nr-brmb-agristability-powerapps | benefit app/package.json | dependencies | ^19.2.0 | ❌ |
-| nr-results-exam | frontend/package.json | dependencies | ^19.2.0 | ❌ |
 | psfs-sis | Web/psfs-sis-app/package.json | dependencies | ^19.2.0 | ❌ |
 | dep-public | web/package.json | dependencies | ^19.2.1 | ❌ |
 | platform-services-registry | app/package.json | dependencies | ^19.2.1 | ❌ |
@@ -506,6 +511,7 @@
 | nr-fspts | frontend/package.json | dependencies | ^19.2.5 | ❌ |
 | nr-fta | frontend/package.json | dependencies | ^19.2.5 | ❌ |
 | nr-hbs | frontend/package.json | dependencies | ^19.2.5 | ❌ |
+| nr-results | frontend/package.json | dependencies | ^19.2.5 | ❌ |
 | queue-management | appointment-booking/package.json | dependencies | ^19.2.6 | ✅ |
 | common-hosted-workflow | docker-compose/sdg-mock-app/package.json | dependencies | ^19.2.6 | ❌ |
 | invasivesbc | app/package.json | dependencies | ^19.2.6 | ❌ |
@@ -520,6 +526,9 @@
 | nr-fam | frontend/package.json | dependencies | ^19.2.8 | ❌ |
 | nr-fam-isss | frontend/package.json | dependencies | ^19.2.8 | ❌ |
 | bcgw-replication-monitor | apps/web/package.json | dependencies | ^19.3.1 | ✅ |
+| bcparks-staff-portal | frontend/package.json | dependencies | ^19.3.1 | ✅ |
 | digital-trust-common-service | apps/ui/package.json | dependencies | ^19.3.1 | ✅ |
+| nr-epd-organics-info | frontend/package.json | dependencies | ^19.3.1 | ✅ |
 | nr-nmp | frontend/package.json | dependencies | ^19.3.1 | ✅ |
+| common-hosted-workflow | doc-site/package.json | dependencies | ^19.3.1 | ❌ |
 | sso-requests | app/package.json | dependencies | ^19.3.1 | ❌ |

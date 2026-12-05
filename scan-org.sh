@@ -28,7 +28,7 @@ while IFS= read -r REPO || [[ -n "$REPO" ]]; do
   RESULT_FILE="$RESULTS_DIR/$REPO_NAME.json"
 
   echo "▶ Cloning $REPO..."
-  if ! gh repo clone "$REPO" "$CLONE_PATH" -- --depth=1 --single-branch --quiet 2>/dev/null; then
+  if ! gh repo clone "$REPO" "$CLONE_PATH" -- --depth=1 --single-branch --filter=blob:none --quiet 2>/dev/null; then
     echo "  ⚠ Skipping $REPO (clone failed)"
     echo '{"reactVersions":[],"designSystemVersions":[],"components":{}}' > "$RESULT_FILE"
     continue

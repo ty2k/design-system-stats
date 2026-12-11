@@ -70,6 +70,7 @@ bcgov/conservation-prioritization
 bcgov/crt
 bcgov/csa
 bcgov/csbc-nodejs-starter
+bcgov/csbc-remediator-scanner
 bcgov/csbc-service-catalogue
 bcgov/csbc-single-digital-gateway
 bcgov/csit-backstage-microcks-plugin
@@ -88,6 +89,7 @@ bcgov/digital-marketplace-next
 bcgov/digital-talent
 bcgov/digital-trust-common-service
 bcgov/digital-trust-toolkit
+bcgov/directory
 bcgov/ditp-showcase-creator-ui
 bcgov/DriveBC.ca
 bcgov/eaaf-automation
@@ -103,6 +105,7 @@ bcgov/elmsd-abp
 bcgov/elmsd-eslint-config
 bcgov/elmsd-nextjs-headless
 bcgov/elmsd-nodejs
+bcgov/eo-dmi-fabric-rayfin
 bcgov/epic-public
 bcgov/EPIC.analytics
 bcgov/EPIC.centre

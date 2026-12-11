@@ -2,35 +2,35 @@
 
 | Component | Total Instances | Repos Using It |
 | --- | --- | --- |
-| Button | 1502 | 30 |
+| Button | 1541 | 31 |
 | Link | 434 | 12 |
-| TextField | 313 | 24 |
-| InlineAlert | 261 | 16 |
+| TextField | 326 | 25 |
+| InlineAlert | 279 | 17 |
 | Checkbox | 165 | 16 |
 | Text | 157 | 7 |
-| Select | 138 | 17 |
-| TextArea | 129 | 11 |
-| Modal | 127 | 14 |
-| ButtonGroup | 114 | 10 |
-| Radio | 110 | 15 |
+| Select | 138 | 18 |
+| TextArea | 130 | 12 |
+| Modal | 129 | 14 |
+| ButtonGroup | 116 | 10 |
+| Radio | 112 | 15 |
 | NumberField | 102 | 3 |
-| Heading | 98 | 11 |
+| Heading | 99 | 11 |
+| Form | 94 | 11 |
 | AlertDialog | 89 | 10 |
-| Form | 88 | 10 |
-| Header | 64 | 47 |
+| Header | 66 | 49 |
+| RadioGroup | 61 | 15 |
 | DatePicker | 61 | 7 |
-| RadioGroup | 60 | 15 |
-| Footer | 50 | 41 |
-| Dialog | 38 | 12 |
+| Footer | 52 | 43 |
+| Dialog | 40 | 12 |
 | Callout | 33 | 7 |
 | CheckboxGroup | 32 | 11 |
 | Accordion | 32 | 8 |
-| ProgressCircle | 25 | 6 |
+| ProgressCircle | 26 | 6 |
+| ToggleButton | 22 | 5 |
 | MenuItem | 22 | 2 |
 | AccordionGroup | 21 | 6 |
 | Tooltip | 19 | 6 |
 | Switch | 17 | 8 |
-| ToggleButton | 16 | 4 |
 | SvgInfoIcon | 16 | 3 |
 | Separator | 15 | 5 |
 | AlertBanner | 15 | 5 |
@@ -43,29 +43,29 @@
 | TooltipTrigger | 7 | 6 |
 | ToggleButtonGroup | 7 | 4 |
 | SvgExclamationIcon | 7 | 5 |
-| SvgCloseIcon | 5 | 4 |
+| SvgCloseIcon | 6 | 5 |
+| SvgChevronRightIcon | 5 | 4 |
+| SvgChevronLeftIcon | 5 | 4 |
 | SvgUpRightFromSquareIcon | 4 | 2 |
 | SvgExclamationCircleIcon | 4 | 2 |
 | SvgChevronUpIcon | 4 | 3 |
-| SvgChevronRightIcon | 4 | 3 |
-| SvgChevronLeftIcon | 4 | 3 |
 | SvgCheckCircleIcon | 4 | 3 |
 | Subheader | 4 | 3 |
 | DialogTrigger | 4 | 2 |
+| SvgBcLogo | 3 | 3 |
 | FooterLinks | 3 | 2 |
+| SvgPlusIcon | 2 | 2 |
+| SvgMinusIcon | 2 | 2 |
 | SvgCheckIcon | 2 | 2 |
 | SvgBcOutlineIcon | 2 | 2 |
-| SvgBcLogo | 2 | 2 |
 | MenuSectionHeader | 2 | 1 |
 | MenuSection | 2 | 1 |
+| Calendar | 2 | 2 |
 | TimeField | 1 | 1 |
 | SvgReactAriaIcon | 1 | 1 |
-| SvgPlusIcon | 1 | 1 |
 | SvgPlaceholderIcon | 1 | 1 |
-| SvgMinusIcon | 1 | 1 |
 | SvgCalendarIcon | 1 | 1 |
 | SvgBetaIcon | 1 | 1 |
-| Calendar | 1 | 1 |
 
 ## React versions for repos using the component library
 
@@ -112,6 +112,7 @@
 | chosen | frontend/package.json | dependencies | ^19.0.0 |
 | common-notify | frontend/package.json | dependencies | ^19.0.0 |
 | CONN-TAP | app/frontend/package.json | dependencies | ^19.0.0 |
+| directory | frontend/package.json | dependencies | ^19.0.0 |
 | educ-azure-app | frontend/package.json | dependencies | ^19.0.0 |
 | error-lookup-tool | package.json | dependencies | ^19.0.0 |
 | fin-pay-transparency | packages/@bcgov_vuetify-theme/demos/bcgov-react-components-demo/package.json | dependencies | ^19.0.0 |
@@ -141,6 +142,7 @@
 | queue-management | appointment-booking/package.json | dependencies | ^19.2.6 |
 | Capstone-2026 | package.json | dependencies | ^19.2.7 |
 | Capstone-2026 | package.json | devDependencies | ^19.2.7 |
+| eo-dmi-fabric-rayfin | packages/frontend/package.json | dependencies | ^19.2.7 |
 | automated-statusing-tool | frontend/package.json | dependencies | ^19.2.8 |
 | bcgw-replication-monitor | apps/web/package.json | dependencies | ^19.3.1 |
 | bcparks-staff-portal | frontend/package.json | dependencies | ^19.3.1 |
@@ -154,7 +156,7 @@
 | --- | --- | --- | --- | --- |
 | biohubbc-taxonomy | app/package.json | dependencies | ~16.14.0 | ❌ |
 | restoration-tracker | app/package.json | dependencies | ~16.14.0 | ❌ |
-| sysdig-ai-remediation-testing | frontend/package.json | dependencies | ~16.14.0 | ❌ |
+| sysdig-ai-remediation-testing | tfrs/frontend/package.json | dependencies | ~16.14.0 | ❌ |
 | tfrs | frontend/package.json | dependencies | ~16.14.0 | ❌ |
 | nert-restoration-tracker | app/package.json | dependencies | ~18.3.1 | ❌ |
 | bc-wallet-mobile | packages/bcsc-core/package.json | devDependencies | ~19.1.4 | ❌ |
@@ -434,6 +436,7 @@
 | chosen | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | common-notify | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | CONN-TAP | app/frontend/package.json | dependencies | ^19.0.0 | ✅ |
+| directory | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | educ-azure-app | frontend/package.json | dependencies | ^19.0.0 | ✅ |
 | error-lookup-tool | package.json | dependencies | ^19.0.0 | ✅ |
 | fin-pay-transparency | packages/@bcgov_vuetify-theme/demos/bcgov-react-components-demo/package.json | dependencies | ^19.0.0 | ✅ |
@@ -517,6 +520,7 @@
 | invasivesbc | app/package.json | dependencies | ^19.2.6 | ❌ |
 | Capstone-2026 | package.json | dependencies | ^19.2.7 | ✅ |
 | Capstone-2026 | package.json | devDependencies | ^19.2.7 | ✅ |
+| eo-dmi-fabric-rayfin | packages/frontend/package.json | dependencies | ^19.2.7 | ✅ |
 | wps | mobile/asa-go/package.json | dependencies | ^19.2.7 | ❌ |
 | wps | web/apps/wps-web/package.json | dependencies | ^19.2.7 | ❌ |
 | wps | web/packages/ui/package.json | dependencies | ^19.2.7 | ❌ |
@@ -531,4 +535,5 @@
 | nr-epd-organics-info | frontend/package.json | dependencies | ^19.3.1 | ✅ |
 | nr-nmp | frontend/package.json | dependencies | ^19.3.1 | ✅ |
 | common-hosted-workflow | doc-site/package.json | dependencies | ^19.3.1 | ❌ |
+| csbc-remediator-scanner | apps/ui-web/package.json | dependencies | ^19.3.1 | ❌ |
 | sso-requests | app/package.json | dependencies | ^19.3.1 | ❌ |
